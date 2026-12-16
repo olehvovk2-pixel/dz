@@ -135,6 +135,94 @@ body {
 	line-height: 1.7;
 }
 
+.newsletter {
+	width: calc(100% + 40px);
+	margin: 105px -20px 0;
+	padding: 58px 20px 52px;
+	background: #f0f0f0;
+	text-align: center;
+}
+
+.newsletter h2 {
+	margin: 0 0 55px;
+	color: #333;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(25px, 4vw, 32px);
+	font-weight: 400;
+}
+
+.newsletter-form {
+	display: flex;
+	align-items: center;
+	max-width: 350px;
+	margin: 0 auto;
+	border-bottom: 1px solid #333;
+}
+
+.newsletter-form input {
+	width: 100%;
+	min-width: 0;
+	padding: 10px 2px;
+	border: 0;
+	outline: 0;
+	background: transparent;
+	color: #333;
+	font: 14px Georgia, "Times New Roman", serif;
+}
+
+.newsletter-form input::placeholder {
+	color: #777;
+	opacity: 1;
+}
+
+.newsletter-form button {
+	display: grid;
+	flex: 0 0 38px;
+	place-items: center;
+	padding: 7px;
+	border: 0;
+	background: transparent;
+	color: #555;
+	cursor: pointer;
+}
+
+.newsletter-form button svg {
+	width: 27px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 1.2;
+}
+
+.newsletter-form button:focus-visible,
+.newsletter-form input:focus-visible {
+	outline: 2px solid #777;
+	outline-offset: 3px;
+}
+
+.newsletter-note {
+	margin: 12px 0 0;
+	color: #777;
+	font-size: 12px;
+}
+
+.post-grid-after-newsletter {
+	margin-top: 90px;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
 @media (max-width: 600px) {
 	.site-header {
 		padding: 22px 6%;
@@ -159,5 +247,18 @@ body {
 		grid-template-columns: 1fr;
 		gap: 56px;
 		margin-top: 72px;
+	}
+
+	.newsletter {
+		margin-top: 72px;
+		padding: 48px 20px 42px;
+	}
+
+	.newsletter h2 {
+		margin-bottom: 40px;
+	}
+
+	.post-grid-after-newsletter {
+		margin-top: 62px;
 	}
 }

@@ -53,6 +53,33 @@
                 <p class="post-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
             </article>
         </section>
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <h2 id="newsletter-title">Sign up for our newsletter!</h2>
+            <form class="newsletter-form" onsubmit="return false;">
+                <label class="visually-hidden" for="newsletter-email">Email address</label>
+                <input id="newsletter-email" type="email" placeholder="Enter a valid email address" autocomplete="email">
+                <button type="submit" aria-label="Sign up for the newsletter">
+                    <svg viewBox="0 0 32 24" aria-hidden="true" focusable="false">
+                        <path d="M2 3 30 12 2 21l5-9-5-9Zm5 9h23" />
+                    </svg>
+                </button>
+            </form>
+            <p class="newsletter-note">This demo form does not send or store your email address.</p>
+        </section>
+        <section class="post-grid post-grid-after-newsletter" aria-label="More stories">
+            <article class="post-card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A traveler enjoying a quiet walk outdoors">
+                <p class="post-category">Lifestyle</p>
+                <h2>Top 10 songs for running</h2>
+                <p class="post-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+            </article>
+            <article class="post-card">
+                <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A quiet road through a snowy winter landscape">
+                <p class="post-category">Lifestyle</p>
+                <h2>Cold winter days</h2>
+                <p class="post-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+            </article>
+        </section>
     </main>
 </body>
 </html>
