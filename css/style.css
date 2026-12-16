@@ -223,6 +223,77 @@ body {
 	border: 0;
 }
 
+.load-more-wrap {
+	display: flex;
+	justify-content: center;
+	padding: 78px 0 120px;
+}
+
+.load-more-button {
+	padding: 16px 32px;
+	border: 1px solid #777;
+	background: transparent;
+	color: #666;
+	font: 20px Georgia, "Times New Roman", serif;
+	cursor: pointer;
+}
+
+.load-more-button:hover,
+.load-more-button:focus-visible {
+	background: #f0f0f0;
+	outline: none;
+}
+
+.site-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+	min-height: 80px;
+	padding: 22px clamp(20px, 4.3vw, 70px);
+	background: #f0f0f0;
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+.footer-legal,
+.footer-social {
+	display: flex;
+	align-items: center;
+	gap: 22px;
+}
+
+.footer-legal a,
+.footer-social a {
+	color: #333;
+	text-decoration: none;
+}
+
+.footer-social {
+	gap: 16px;
+}
+
+.footer-social a {
+	display: inline-flex;
+	color: #666;
+}
+
+.footer-social svg {
+	width: 17px;
+	height: 17px;
+	fill: currentColor;
+}
+
+.footer-social a:last-child svg {
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+}
+
+.footer-social .social-dot {
+	fill: currentColor;
+	stroke: none;
+}
+
 @media (max-width: 600px) {
 	.site-header {
 		padding: 22px 6%;
@@ -260,5 +331,15 @@ body {
 
 	.post-grid-after-newsletter {
 		margin-top: 62px;
+	}
+
+	.load-more-wrap {
+		padding: 62px 0 80px;
+	}
+
+	.site-footer {
+		align-items: flex-start;
+		flex-direction: column;
+		padding: 24px 20px;
 	}
 }
