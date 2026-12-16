@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" role="img" aria-labelledby="title description">
+  <title id="title">Two friends in the desert</title>
+  <desc id="description">A black-and-white illustration of two women wearing sunglasses against desert dunes.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f3f3f1"/>
+      <stop offset="1" stop-color="#d7d7d4"/>
+    </linearGradient>
+    <linearGradient id="dune" x2="0" y2="1">
+      <stop stop-color="#bdbdb9"/>
+      <stop offset="1" stop-color="#858580"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="760" fill="url(#sky)"/>
+  <circle cx="1130" cy="170" r="78" fill="#fff" opacity=".72"/>
+  <path d="M0 420Q260 300 545 420T1080 395T1440 370V760H0Z" fill="#d0d0cc"/>
+  <path d="M0 520Q300 380 620 505T1190 470T1440 450V760H0Z" fill="url(#dune)"/>
+  <path d="M0 650Q310 520 660 620T1260 585T1440 600V760H0Z" fill="#555552"/>
+  <path d="M0 705Q250 635 510 690T1000 675T1440 650V760H0Z" fill="#292927"/>
+  <g stroke="#242422" stroke-linejoin="round">
+    <!-- Left figure -->
+    <path d="M350 760q18-120 115-157l63-24 146 16q92 32 123 165Z" fill="#343432" stroke-width="5"/>
+    <path d="M493 572q-19-47-10-126l154-54q57 39 53 131l-18 83-116 32Z" fill="#c4c4c0" stroke-width="5"/>
+    <path d="M479 474q-48-76-9-180 28-76 111-84 91-8 131 65 22 40 14 112l-26 90-35-81-142 15-17 68Z" fill="#282826" stroke-width="6"/>
+    <path d="M493 405q-13-86 18-133 24-37 72-40 61-4 91 45 26 41 13 119l-17 73q-29 54-77 57-55 2-82-47Z" fill="#dededb" stroke-width="5"/>
+    <path d="M479 358q14-105 74-144 72-48 141 8 34 27 43 85-46-35-83-37-64-4-112 33-28 22-63 55Z" fill="#242422" stroke-width="5"/>
+    <path d="M489 355q45-30 88-26l-5 45q-10 29-39 27-32-3-44-46Zm100-25q50-22 98 0l-10 43q-10 25-40 24-31-1-42-30Z" fill="#222220" stroke-width="6"/>
+    <path d="M574 338q8-11 17-11m-100 5 88 8m8-3 100-23" fill="none" stroke-width="8"/>
+    <path d="M577 430q20 16 39 1" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <!-- Right figure -->
+    <path d="M690 760q25-140 121-174l67-26 135 23q95 35 124 177Z" fill="#e6e6e2" stroke-width="5"/>
+    <path d="M823 580q-14-50-3-122l151-62q60 43 56 135l-17 73-119 25Z" fill="#b7b7b2" stroke-width="5"/>
+    <path d="M806 477q-53-66-25-167 21-77 97-101 89-28 144 37 31 37 31 111l-17 104-44-82-141 28-24 73Z" fill="#252523" stroke-width="6"/>
+    <path d="M824 401q-6-88 30-131 29-35 77-30 60 6 84 57 20 44 1 120l-22 71q-33 50-81 47-55-3-76-55Z" fill="#dededb" stroke-width="5"/>
+    <path d="M805 353q27-102 91-132 77-37 137 29 30 31 31 91-41-42-77-49-63-14-116 15-30 17-66 46Z" fill="#242422" stroke-width="5"/>
+    <path d="M818 348q48-23 90-13l-10 45q-13 27-42 22-31-6-38-54Zm101-39q52-14 97 14l-17 41q-13 23-43 18-30-6-37-38Z" fill="#222220" stroke-width="6"/>
+    <path d="M900 337q9-10 18-9m-100-8 90 15m8-3 101-10" fill="none" stroke-width="8"/>
+    <path d="M907 425q19 18 39 5" fill="none" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#f4f4f1" stroke-linecap="round" opacity=".42">
+    <path d="M85 568q145-61 282-42" stroke-width="3"/>
+    <path d="M1080 540q143-56 281-29" stroke-width="3"/>
+    <path d="M170 690q133-35 255-15" stroke-width="2"/>
+  </g>
+</svg>

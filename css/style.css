@@ -51,9 +51,30 @@ body {
 	color: #b49a74;
 }
 
+.page-content {
+	padding: 20px 20px 60px;
+}
+
+.hero-image {
+	width: 100%;
+	margin: 0;
+	overflow: hidden;
+	background: #d7d7d4;
+}
+
+.hero-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
 @media (max-width: 600px) {
 	.site-header {
 		padding: 22px 6%;
+	}
+
+	.page-content {
+		padding: 12px 20px 40px;
 	}
 
 	.navbar {
